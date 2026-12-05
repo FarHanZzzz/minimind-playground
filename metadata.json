@@ -1,0 +1,6 @@
+{
+  "name": "MiniMind Playground",
+  "description": "Train a real tiny character-level Transformer or RNN language model directly in your browser and chat with it live.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
